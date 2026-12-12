@@ -15,26 +15,29 @@ The purpose of this project is to practice web element interactions, explicit wa
 
 ## Test Scenarios
 
-### Test 1: Remove Checkbox
+### Test 1: Remove the checkbox
 
 **Test File:** `RemoveCheckBox.test.js`
 
-- Verify that the checkbox is initially present.
-- Click the Remove button.
-- Wait for the checkbox to be removed.
-- Verify the success message "It's gone!".
-- Confirm that the checkbox is no longer displayed.
+- Test 1: Verify whether the checkbox is initially present
+- Test 1: Click the Remove button
+- Test 1: Use Explicit Wait
+- Test 1: Verify the "It's gone!" message
+- Test 1: Verify that the checkbox is no longer there
 
 **Result:** PASSED
 
-### Test 2: Enable Text Field
+### Test 2: Enable the text field
 
 **Test File:** `EnableTextField.test.js`
 
-- Verify that the input field is initially disabled.
-- Click the Enable button.
-- Wait for the input field to become enabled.
-- Verify that the input field is enabled successfully.
+- Test 2: Open a fresh page
+- Test 2: Verify that the input field is disabled
+- Test 2: Click the Enable button
+- Test 2: Use Explicit Wait
+- Test 2: Type your own name
+- Test 2: Verify the value of the input field
+- Test 2: Verify the "It's enabled!" message
 
 **Result:** PASSED
 
@@ -62,10 +65,10 @@ Selenium-Dynamic-Controls/
 
 Both automated test cases were executed successfully with zero failures.
 
-### Test 1: Remove Checkbox
+### Test 1: Remove the checkbox
 ![Remove Checkbox Test](screenshots/remove-checkbox-test.png)
 
-### Test 2: Enable Text Field
+### Test 2: Enable the text field
 ![Enable Text Field Test](screenshots/enable-textfield-test.png)
 
 ## Conclusion
