@@ -11,7 +11,6 @@ The purpose of this project is to practice web element interactions, explicit wa
 - JavaScript
 - Node.js
 - Selenium WebDriver
-- Mocha Test Framework
 
 ## Test Scenarios
 
