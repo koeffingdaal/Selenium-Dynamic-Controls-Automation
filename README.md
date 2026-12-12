@@ -44,8 +44,11 @@ The purpose of this project is to practice web element interactions, explicit wa
 
 ```text
 Selenium-Dynamic-Controls-Automation/
-│
+├── node_modules
 ├── Pages/
+    ├── Base.js
+    ├── EnableTextField.js
+    ├── RemoveCheckBox.js
 ├── Test/
 │   ├── RemoveCheckBox.test.js
 │   └── EnableTextField.test.js
