@@ -43,7 +43,7 @@ The purpose of this project is to practice web element interactions, explicit wa
 ## Project Structure
 
 ```text
-Selenium-Dynamic-Controls/
+Selenium-Dynamic-Controls-Automation/
 │
 ├── Pages/
 ├── Test/
